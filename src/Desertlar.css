@@ -1,0 +1,73 @@
+.cardsde {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 7.5% 0 7.5%;
+}
+
+.cardde {
+    border-radius: 12px;
+    background-color: #fff;
+    text-align:left;
+    height: 350px;
+    padding: 10px 10px;
+    box-shadow: 0 1px 20px rgb(235, 235, 235);
+    margin: 16px 8px 0 8px;
+    transition: 0.3s;
+}
+
+.cardde:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.carddeImg {
+    width: 100%;
+}
+
+.imgBox {
+    height: 248px;
+    width: 232px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carddeName {
+    margin: 10px 0 0 12px;
+    font-size: 16px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.carddePrice {
+    background-color: #ebebeb;
+    height: 26px;
+    width: 104px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: 0 0 0 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.infoBox {
+    height: 38px;
+    width: 200px;
+    margin: 4px 0 4px 12px;
+    display: flex;
+    align-items: center;
+}
+
+.carddeInfo {
+    font-size: 12px;
+    color: #828282;
+    line-height: 1.1;
+    display: inline-block;
+}
+
+.namedeKategory {
+    margin: 26px 8% 0 8%;
+    font-size: 22px;
+    font-weight: 700;
+}
+

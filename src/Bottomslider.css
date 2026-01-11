@@ -1,0 +1,49 @@
+.btn1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 231px;
+    color: #828282;
+    font-size: 16px;
+    height: 44px;
+    margin: 4px;
+    border-radius: 22px;
+}
+
+.btn2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 231px;
+    color: #828282;
+    font-size: 16px;
+    height: 44px;
+    margin: 4px;
+    border-radius: 22px;
+}
+
+.box {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.box.active {
+    background-color: white;
+    color: black;
+}
+
+.location {
+    height: 38px;
+    width: 608px;
+    background-color: #fffbee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px 0 26px;
+    border-radius: 10px;
+    border: solid 1px #ffc600;
+}
+
+.location:hover {
+    cursor: pointer;
+}

@@ -1,0 +1,30 @@
+.playApp {
+    display: flex;
+    height: 40px;
+    width: 138px;
+    background-color: black;
+    margin-bottom: 10px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 10px;
+    opacity: 1;
+}
+
+.playApp:hover {
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+.textFour {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.text {
+    font-size: 18px;
+    width: 460px;
+    margin-left: 6px;
+}

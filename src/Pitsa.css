@@ -1,0 +1,232 @@
+.cardspi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 7.5% 0 7.5%;
+}
+
+.cardpi {
+    border-radius: 12px;
+    background-color: #fff;
+    text-align: left;
+    height: 360px;
+    padding: 10px 10px;
+    box-shadow: 0 1px 20px rgb(235, 235, 235);
+    margin: 16px 8px 0 8px;
+    transition: 0.3s;
+}
+
+.cardpi:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.cardpiImg {
+    width: 100%;
+}
+
+.imgpiBox {
+    height: 248px;
+    width: 243px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardpiName {
+    margin: 10px 0 0 12px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cardpiPrice {
+    background-color: #ebebeb;
+    height: 26px;
+    width: 104px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: 0 0 0 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.infopiBox {
+    height: 38px;
+    width: 220px;
+    margin: 6px 0 10px 12px;
+    display: flex;
+    align-items: center;
+}
+
+.cardpiInfo {
+    font-size: 13px;
+    color: #828282;
+    line-height: 1.1;
+    display: inline-block;
+}
+
+.namepiKategory {
+    margin: 26px 8% 0 8%;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.kartabigbox {
+    width: 424px;
+    height: 270px;
+    margin-top: 8px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    overflow: auto;
+}
+
+.kartabigbox::-webkit-scrollbar {
+    width: 0;
+}
+
+.tashqidiv {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(9px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    background: #5252525d;
+}
+
+.ichkidiv {
+    height: 600px;
+    width: 900px;
+    border-radius: 30px;
+    background-color: #fff;
+    padding: 0px;
+    display: flex;
+}
+
+.kartabox {
+    height: 146px;
+    width: 134px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 2px 16px rgb(235, 235, 235);
+    transition: 0.3s;
+    margin: 5px 4px 5px 4px;
+}
+
+.kartabox:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.plus {
+    height: 25px;
+    margin: 10px 0 0 10px;
+}
+
+.masalligladiv {
+    display: flex;
+    justify-content: center;
+}
+
+.masalligla {
+    height: 60px;
+}
+
+.masallignomibox {
+    display: flex;
+    justify-content: center;
+}
+
+.masallignomi {
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.obshinarxibox {
+    display: flex;
+    justify-content: center;
+    margin-top: 4px;
+}
+
+.obshinarxi {
+    font-size: 14px;
+    font-weight: 700;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.closeimg {
+    height: 29px;
+}
+
+.closeimg:hover {
+    cursor: pointer;
+}
+
+.box3btn {
+    height: 50px;
+    width: 424px;
+    background-color: #f4f4f4;
+    display: flex;
+    border-radius: 25px;
+    margin-top: 16px;
+    align-items: center;
+    justify-content: center;
+}
+
+.box3btn:hover {
+    cursor: pointer;
+}
+
+.box2btn {
+    height: 50px;
+    width: 238px;
+    background-color: #f4f4f4;
+    display: flex;
+    border-radius: 25px;
+    margin-top: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.box2btn:hover {
+    cursor: pointer;
+}
+
+.bort {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 50px;
+    width: 176px;
+    background-color: #ffc600;
+    border-radius: 25px;
+    margin-top: 5px;
+}
+
+.bort:hover {
+    cursor: pointer;
+}
+
+.btnkarzina {
+    height: 50px;
+    width: 424px;
+    background-color: #006f4c;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 25px;
+    margin-top: 30px;
+}
+
+.btnkarzina:hover {
+    cursor: pointer;
+    background-color: #009465;
+    transition: 0.2s;
+}

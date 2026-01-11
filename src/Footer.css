@@ -1,0 +1,58 @@
+.footer {
+    background-color: #262a2c;
+    height: 306px;
+}
+
+.iconMessenger {
+    height: 26px;
+    opacity: 0.7;
+    margin-right: 14px;
+}
+
+.iconMessenger:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.iconMessengerr {
+    height: 24px;
+    opacity: 0.7;
+    margin-right: 16px;
+}
+
+.iconMessengerr:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.footLogo {
+    width: 220px;
+    margin-bottom: 20px;
+}
+
+.footLogo:hover {
+    cursor: pointer;
+}
+
+.telNumber {
+    font-size: 12px;
+    color: white;
+}
+
+.telNumber:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.footInfo {
+    color: #ffffff80;
+    font-size: 18px;
+    list-style: none;
+    margin-bottom: 8px;
+}
+
+.footInfo:hover {
+    cursor: pointer;
+    text-decoration: underline;
+    color: white;
+}

@@ -1,0 +1,51 @@
+.category {
+    margin: 20px 0 0 0;
+    display: flex;
+    padding: 6px 110px 6px 110px;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    background-color: white;
+    width: 1120px;
+    
+}
+
+/* .category.sticky {
+    box-shadow: 0 10px 20px -10px rgb(235, 235, 235);
+} */
+
+.li {
+    padding: 5px 15px;
+    background-color: #f0f0f0ff;
+    border-radius: 14px;
+    font-size: 16px;
+    color: #1f1f1f;
+}
+
+.li:hover {
+    background-color: #bddfbdc4;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.basketBtn {
+    border: none;
+    background-color: #ff002b;
+    color: white;
+    padding: 8px 22px;
+    border-radius: 22px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: 0.3s;
+    transform-origin: right center;
+}
+
+.basketBtn:hover {
+    cursor: pointer;
+    transform: scaleX(1.1);
+}

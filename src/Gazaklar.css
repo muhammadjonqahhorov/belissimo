@@ -1,0 +1,129 @@
+.cardsga {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 7.5% 0 7.5%;
+}
+
+.cardga {
+    border-radius: 12px;
+    background-color: #fff;
+    text-align:left;
+    height: 360px;
+    padding: 10px 10px;
+    box-shadow: 0 1px 20px #ebebeb;
+    margin: 16px 8px 0 8px;
+    transition: 0.3s;
+}
+
+.cardga:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.cardgaImg {
+    width: 100%;
+}
+
+.imggaBox {
+    height: 248px;
+    width: 232px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardgaName {
+    margin: 10px 0 0 12px;
+    font-size: 16px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.cardgaPrice {
+    background-color: #ebebeb;
+    height: 26px;
+    width: 104px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: 0 0 0 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.infogaBox {
+    height: 38px;
+    width: 210px;
+    margin: 8px 0 14px 12px;
+    display: flex;
+    align-items: center;
+}
+
+.cardgaInfo {
+    font-size: 13px;
+    color: #828282;
+    line-height: 0.9;
+    display: inline-block;
+}
+
+.namegaKategory {
+    margin: 26px 8% 0 8%;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.bigboxgazak {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(9px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    background: #5252525d;
+}
+
+.miniboxgazak {
+    height: 400px;
+    width: 900px;
+    border-radius: 30px;
+    background-color: #fff;
+    padding: 0px;
+}
+
+.btnsavatgazak {
+    height: 50px;
+    width: 400px;
+    background-color: #006f4c;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 25px;
+}
+
+.btnsavatgazak:hover {
+    cursor: pointer;
+    background-color: #009465;
+    transition: 0.2s;
+}
+
+.closestrelka {
+    height: 57px;
+    width: 57px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 29px;
+    box-shadow: 0 1px 10px #c7c7c7;
+    margin: 16px 0 4px 16px;
+    position: absolute;
+    z-index: 2;
+}
+
+.closestrelka:hover {
+    cursor: pointer;
+}

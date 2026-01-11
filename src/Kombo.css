@@ -1,0 +1,104 @@
+.cardsko {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 7.5% 0 7.5%;
+}
+
+.cardko {
+    border-radius: 12px;
+    background-color: #fff;
+    text-align:left;
+    height: 328px;
+    padding: 10px 10px;
+    box-shadow: 0 1px 20px rgb(235, 235, 235);
+    margin: 14px 8px 0 8px;
+    transition: 0.3s;
+}
+
+.cardko:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.cardkoImg {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.imgkoBox {
+    margin-left: 6px;
+    height: 170px;
+    width: 232px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardkoName {
+    margin: 10px 0 0 6px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cardkoPrice {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0 0 0 6px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.infokoBox {
+    height: 62px;
+    width: 230px;
+    margin: 10px 0 4px 6px;
+    display: flex;
+}
+
+.cardkoInfo {
+    font-size: 15px;
+    color: #000000;
+    line-height: 1;
+    display: inline-block;
+}
+
+.namekoKategory {
+    margin: 26px 8% 0 8%;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.eskiNarx {
+    color: #8d8d8d;
+    font-size: 18px;
+    position: relative;
+}
+
+.redLine {
+    position: absolute;
+}
+
+.eskiBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.obshiNarxBox {
+    display: flex;
+    margin: 0 8px;
+}
+
+.foiz {
+    height: 30px;
+    width: 54px;
+    background-color: #ff002b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 15px;
+    margin-left: 14px;
+}
+

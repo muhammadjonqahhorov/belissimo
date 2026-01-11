@@ -1,0 +1,140 @@
+.coin {
+    width: 32px;
+}
+
+.coin:hover {
+    cursor: pointer;
+}
+
+.halalLogo {
+    height: 50px;
+}
+
+.halalLogo:hover {
+    cursor: pointer;
+}
+
+.boxBac {
+    height: 44px;
+    width: 44px;
+    background-color: rgba(245, 243, 243, 0.425);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.time {
+    font-size: 14px;
+    color: #64748b;
+    position: relative;
+}
+
+.belissimoLogo {
+    width: 180px;
+    height: 55px;
+}
+
+.belissimoLogo:hover {
+    cursor: pointer;
+}
+
+.loginBtn {
+    padding: 15px 25px;
+    background-color: #006F4C;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    border: none;
+}
+
+.loginBtn:hover {
+    cursor: pointer;
+    background-color: #009465;
+    transition: 0.3s;
+}
+
+.iconStrelka:hover {
+    cursor: pointer;
+}
+
+.viloyat {
+    font-size: 18px;
+    color: #047857;
+    font-weight: 700;
+}
+
+.viloyat:hover {
+    cursor: context-menu;
+}
+
+.textCur {
+    font-size: 11px;
+    color: #64748b;
+    line-height: 1.1;
+    display: inline-block;
+}
+
+.textCur:hover {
+    cursor: context-menu;
+}
+
+.tooltip {
+    width: 210px;
+    height: 106px;
+    background-color: white;
+    border-radius: 15px;
+    position: absolute;
+    z-index: 10;
+    left: -90px;
+    top: 26px;
+    padding: 10px 20px;
+}
+
+.time:hover {
+    cursor: context-menu;
+}
+
+.viloyatlar {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(3px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.modall {
+    height: 520px;
+    width: 450px;
+    background-color: #fff;
+    border-radius: 30px;
+    overflow: auto;
+}
+
+.modall::-webkit-scrollbar {
+    width: 0;
+}
+
+.tumanlar {
+    width: 100%;
+    padding: 4px 0 5px 0;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tumanlar:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.ultuman {
+    list-style: none;
+    padding: 20px 0 20px 22px;
+    margin: 0;
+}

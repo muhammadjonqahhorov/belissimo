@@ -1,0 +1,75 @@
+.cardsic {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 7.5% 0 7.5%;
+}
+
+.cardic {
+    border-radius: 12px;
+    background-color: #fff;
+    text-align:left;
+    padding: 10px 10px;
+    box-shadow: 0 1px 20px rgb(235, 235, 235);
+    margin: 16px 8px 0 8px;
+    transition: 0.3s;
+}
+
+.cardic:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.cardicImg {
+    width: 100%;
+}
+
+.imgicBox {
+    height: 248px;
+    width: 232px;
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nameicBox {
+    height: 22px;
+    width: 230px;
+    margin-left: 12px;
+}
+
+.cardicName {
+    margin: 10px 0 0 0;
+    font-size: 16px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.cardicPrice {
+    background-color: #ebebeb;
+    height: 26px;
+    width: 104px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: 0 0 8px 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cardicInfo {
+    font-size: 14px;
+    color: #828282;
+    line-height: 1.1;
+    display: inline-block;
+    width: 220px;
+    margin-bottom: 4px;
+    padding: 0 0 10px 13px;
+    height: 22px;
+}
+
+.nameicKategory {
+    margin: 26px 8% 0 8%;
+    font-size: 22px;
+    font-weight: 700;
+}
+
